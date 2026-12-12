@@ -55,7 +55,25 @@ body{
 
     margin-bottom:25px;
 }
+.top-logos{
 
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px;
+
+    margin-bottom:30px;
+}
+
+.top-logos img{
+
+    max-height:80px;
+
+    width:auto;
+}
 .sidebar nav{
 
     display:flex;
