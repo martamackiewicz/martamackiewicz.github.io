@@ -1,2 +1,2 @@
 # martamackiewicz.github.io
-Personal academic and professional portfolio.
+Personal academic and professional portfolio. CDE
