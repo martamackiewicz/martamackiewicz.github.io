@@ -56,23 +56,20 @@ body{
     margin-bottom:25px;
 }
 .top-logos{
+    width:1000px;
 
     display:flex;
 
-    justify-content:center;
+    justify-content:space-evenly;
 
     align-items:center;
 
-    gap:40px;
-
-    margin-bottom:30px;
+    margin-bottom:20px;
 }
 
 .top-logos img{
-
-    max-height:80px;
-
-    width:250px;
+    height:60px;
+    width:auto;
 }
 .sidebar nav{
 
