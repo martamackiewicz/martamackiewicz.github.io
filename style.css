@@ -65,10 +65,18 @@ body{
 
     align-items:center;
 
-    margin-bottom:30px;
+    margin-bottom:25px;
 
+    padding:15px 30px;
+
+    background:rgba(0,0,0,0.35);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,0.08);
 }
-
 .top-logos img{
 
     width:auto;
