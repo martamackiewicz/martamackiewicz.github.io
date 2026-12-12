@@ -9,35 +9,20 @@ html{
 }
 
 body{
-
     font-family:'Inter',sans-serif;
-
     color:white;
 
-    background:
-        url("assets/background.jpg");
+    background-image:url("assets/background.jpg");
 
-    background-size:cover;
-    background-position:center;
     background-repeat:no-repeat;
-    background-attachment:fixed;
+
+    background-size:100% auto;
+
+    background-position:top center;
 
     min-height:100vh;
 }
 
-/* OVERLAY */
-
-.background-overlay{
-
-    position:fixed;
-
-    inset:0;
-
-    background:
-    rgba(0,0,0,.45);
-
-    z-index:-1;
-}
 
 /* SIDEBAR */
 
