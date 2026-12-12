@@ -27,13 +27,12 @@ body{
 /* SIDEBAR */
 
 .sidebar{
-
     position:fixed;
 
     left:25px;
     top:25px;
 
-    width:95px;
+    width:140px;
     height:92vh;
 
     border-radius:40px;
@@ -43,8 +42,7 @@ body{
 
     backdrop-filter:blur(12px);
 
-    border:
-    1px solid rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.08);
 
     z-index:100;
 }
@@ -109,9 +107,9 @@ body{
 
 main{
 
-    width:700px;
+    width:750px;
 
-    margin-left:160px;
+    margin-left:210px;
 
     padding-top:70px;
 
