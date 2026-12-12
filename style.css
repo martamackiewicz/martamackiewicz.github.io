@@ -312,3 +312,14 @@ main{
 .ubs{
     height:60px;
 }
+
+.name{
+
+    color:white;
+
+    font-size:36px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+}
