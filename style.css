@@ -12,27 +12,24 @@ body{
 
     font-family:'Inter',sans-serif;
 
-    background:black;
-
     color:white;
+
+    background-image:url("assets/background.jpg");
+
+    background-size:100% auto;
+
+    background-repeat:no-repeat;
+
+    background-position:top center;
 
     overflow-x:hidden;
 }
 
-/* BACKGROUND IMAGE */
+/* PAGE */
 
-.page-background{
+.page{
 
-    position:absolute;
-
-    top:0;
-    left:0;
-
-    width:100%;
-
-    height:auto;
-
-    z-index:-10;
+    min-height:3000px;
 }
 
 /* SIDEBAR */
@@ -41,32 +38,21 @@ body{
 
     position:fixed;
 
+    left:25px;
     top:50%;
-    left:30px;
 
     transform:translateY(-50%);
 
-    width:110px;
+    width:140px;
 
-    padding:25px 0;
+    padding:25px;
 
-    border-radius:25px;
+    border-radius:24px;
 
     background:
-    rgba(0,0,0,.60);
+    rgba(0,0,0,.55);
 
     backdrop-filter:blur(20px);
-
-    border:
-    1px solid rgba(255,255,255,.08);
-
-    display:flex;
-
-    flex-direction:column;
-
-    align-items:center;
-
-    gap:12px;
 
     z-index:100;
 }
@@ -75,22 +61,33 @@ body{
 
     color:#35e6d2;
 
-    font-size:32px;
+    font-size:36px;
 
     font-weight:700;
 
-    margin-bottom:15px;
+    margin-bottom:25px;
+
+    text-align:center;
+}
+
+.sidebar nav{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
 }
 
 .sidebar a{
 
-    color:white;
-
     text-decoration:none;
 
-    font-size:15px;
+    color:white;
 
-    transition:.3s;
+    font-size:16px;
+
+    transition:.25s;
 }
 
 .sidebar a:hover{
@@ -104,11 +101,9 @@ main{
 
     width:650px;
 
-    margin-left:190px;
+    margin-left:220px;
 
-    padding-top:80px;
-
-    padding-bottom:200px;
+    padding-top:90px;
 }
 
 /* HERO */
@@ -118,31 +113,31 @@ main{
     background:
     rgba(0,0,0,.75);
 
-    backdrop-filter:blur(18px);
+    backdrop-filter:blur(20px);
 
     border-radius:30px;
 
     padding:50px;
 
-    margin-bottom:30px;
+    margin-bottom:40px;
 }
 
 .eyebrow{
 
     color:#35e6d2;
 
-    letter-spacing:4px;
+    font-size:12px;
 
-    font-size:13px;
+    letter-spacing:5px;
 
     margin-bottom:25px;
 }
 
 .hero h1{
 
-    font-size:88px;
+    font-size:82px;
 
-    line-height:.9;
+    line-height:0.9;
 
     font-weight:300;
 
@@ -156,11 +151,11 @@ main{
     font-style:italic;
 }
 
-.hero-text{
+.hero p{
 
-    font-size:20px;
+    color:#ddd;
 
-    color:#dddddd;
+    font-size:22px;
 
     line-height:1.6;
 
@@ -171,15 +166,15 @@ main{
 
     display:inline-block;
 
-    text-decoration:none;
+    padding:15px 30px;
 
     background:#35e6d2;
 
     color:black;
 
-    padding:14px 28px;
-
     border-radius:999px;
+
+    text-decoration:none;
 
     font-weight:600;
 }
@@ -191,29 +186,31 @@ main{
     background:
     rgba(0,0,0,.75);
 
-    backdrop-filter:blur(18px);
+    backdrop-filter:blur(20px);
 
-    border-radius:25px;
+    border-radius:24px;
 
-    padding:40px;
+    padding:45px;
 
-    margin-bottom:25px;
+    margin-bottom:40px;
 
-    min-height:300px;
+    min-height:500px;
 }
 
 .number{
 
-    color:#ff405e;
-
-    letter-spacing:4px;
+    color:#ff4867;
 
     margin-bottom:20px;
+
+    font-size:14px;
+
+    letter-spacing:4px;
 }
 
 .card h2{
 
-    font-size:40px;
+    font-size:42px;
 
     font-weight:300;
 
@@ -222,7 +219,9 @@ main{
 
 .card p{
 
-    color:#dddddd;
+    color:#ddd;
 
     line-height:1.8;
+
+    font-size:18px;
 }
