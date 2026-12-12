@@ -1,220 +1,127 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Earth Observation | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth Observation Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
-
 <body>
-  <div class="topography"></div>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
 
-  <aside class="sidebar">
-    <a class="brand" href="#home">
-      <span class="brand-icon">◎</span>
-      <span>EO<span class="brand-dot">.</span></span>
-    </a>
+    <!-- Earth -->
+    <img src="assets/earth-transparent.png" alt="Earth" class="earth">
 
-    <div class="nav-label">PORTFOLIO</div>
-    <nav>
-      <a class="nav-link active" href="#home"><span>⌂</span> Home</a>
-      <a class="nav-link" href="#about"><span>◉</span> About</a>
-      <a class="nav-link" href="#education"><span>▤</span> Education</a>
-      <a class="nav-link" href="#projects"><span>⌘</span> Projects</a>
-      <a class="nav-link" href="#skills"><span>◇</span> Skills</a>
-      <a class="nav-link" href="#contact"><span>✉</span> Contact</a>
-    </nav>
+    <!-- Sidebar -->
+    <aside class="sidebar">
 
-    <div class="sidebar-bottom">
-      <div class="sidebar-orbit">✳</div>
-      <p>Exploring our planet</p>
-      <span>SCIENCE · DATA · EARTH</span>
-      <div class="sidebar-footer">© 2026 · PERSONAL PORTFOLIO</div>
-    </div>
-  </aside>
-
-  <main class="main-content">
-    <section class="hero" id="home">
-      <div class="hero-earth">
-        <img src="assets/earth-transparent.png" alt="False-colour satellite image of Earth">
-      </div>
-
-      <div class="hero-content">
-        <div class="eyebrow"><span></span> EARTH OBSERVATION PORTFOLIO</div>
-        <h1>Understanding our planet <em>through data.</em></h1>
-        <p class="hero-description">
-          Exploring Earth through satellite imagery, remote sensing,
-          geospatial analysis and scientific curiosity.
-        </p>
-        <a class="primary-button" href="#projects">
-          Explore my work <span>↗</span>
-        </a>
-        <div class="hero-meta">
-          <span>REMOTE SENSING</span>
-          <span>·</span>
-          <span>GEOLOGY</span>
-          <span>·</span>
-          <span>EARTH SCIENCE</span>
+        <div class="logo">
+            🌎
         </div>
-      </div>
 
-      <div class="scroll-indicator">
-        <span></span> SCROLL TO EXPLORE
-      </div>
-    </section>
+        <nav>
+            <a class="active">Home</a>
+            <a>About</a>
+            <a>Education</a>
+            <a>Projects</a>
+            <a>Skills</a>
+            <a>Contact</a>
+        </nav>
 
-    <section class="content-section" id="about">
-      <div class="section-heading">
-        <span class="section-number">01 / INTRODUCTION</span>
-        <h2>Beyond the pixels.</h2>
-      </div>
-      <div class="glass-card about-card">
-        <div>
-          <span class="card-kicker">ABOUT ME</span>
-          <h3>Curiosity about Earth, seen from above.</h3>
-          <p>
-            I am an Earth observation and remote sensing student with
-            a background in astrophysics and a growing interest in
-            geological processes, imaging spectroscopy and the
-            application of satellite data to understand our planet.
-          </p>
-        </div>
-        <div class="about-symbol">◎</div>
-      </div>
-    </section>
+    </aside>
 
-    <section class="content-section" id="education">
-      <div class="section-heading">
-        <span class="section-number">02 / BACKGROUND</span>
-        <h2>Education.</h2>
-      </div>
-      <div class="glass-card">
-        <div class="timeline-item">
-          <span class="timeline-date">CURRENT</span>
-          <div>
-            <h3>MSc · Earth Observation & Remote Sensing</h3>
-            <p>GeoData Science · Artificial Intelligence for Earth Observation</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <span class="timeline-date">PREVIOUS</span>
-          <div>
-            <h3>BSc · Astrophysics</h3>
-            <p>Physics of the universe, astronomical observations and scientific methods.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <main>
 
-    <section class="content-section" id="projects">
-      <div class="section-heading">
-        <span class="section-number">03 / SELECTED WORK</span>
-        <h2>Research & projects.</h2>
-      </div>
+        <!-- HERO -->
+        <section class="hero glass">
 
-      <div class="project-grid">
-        <article class="glass-card project-card">
-          <div class="project-visual project-flood">
-            <span>01</span>
-            <small>SAR · FLOOD MAPPING</small>
-          </div>
-          <div class="project-info">
-            <span class="card-kicker">REMOTE SENSING</span>
-            <h3>Lake Karla Flood Analysis</h3>
-            <p>Investigating the September 2023 flood in Greece using Sentinel-1 satellite imagery.</p>
-            <a href="#contact">Explore project ↗</a>
-          </div>
-        </article>
+            <div class="hero-top">
+                EARTH OBSERVATION PORTFOLIO
+            </div>
 
-        <article class="glass-card project-card">
-          <div class="project-visual project-geology">
-            <span>02</span>
-            <small>MINERALOGY · SPECTROSCOPY</small>
-          </div>
-          <div class="project-info">
-            <span class="card-kicker">GEOLOGICAL REMOTE SENSING</span>
-            <h3>Imaging Spectroscopy</h3>
-            <p>Exploring how spectral information can reveal mineral composition and geological processes.</p>
-            <a href="#contact">Explore interests ↗</a>
-          </div>
-        </article>
+            <h1>
+                Understanding<br>
+                our planet through<br>
+                <span>data.</span>
+            </h1>
 
-        <article class="glass-card project-card">
-          <div class="project-visual project-gis">
-            <span>03</span>
-            <small>GIS · SPATIAL ANALYSIS</small>
-          </div>
-          <div class="project-info">
-            <span class="card-kicker">GEOSPATIAL SCIENCE</span>
-            <h3>Geospatial Analysis</h3>
-            <p>Working with spatial data, GIS databases, cartography and geospatial workflows.</p>
-            <a href="#contact">Explore project ↗</a>
-          </div>
-        </article>
-      </div>
-    </section>
+            <p>
+                Remote sensing. Geospatial science.
+                A deeper look at Earth.
+            </p>
 
-    <section class="content-section" id="skills">
-      <div class="section-heading">
-        <span class="section-number">04 / EXPERTISE</span>
-        <h2>Tools & methods.</h2>
-      </div>
-      <div class="glass-card skills-card">
-        <div><span>01</span><p>Remote sensing & satellite imagery</p></div>
-        <div><span>02</span><p>Geographic information systems</p></div>
-        <div><span>03</span><p>Python & geospatial programming</p></div>
-        <div><span>04</span><p>Image processing & analysis</p></div>
-        <div><span>05</span><p>Earth observation & AI</p></div>
-        <div><span>06</span><p>Scientific research & data interpretation</p></div>
-      </div>
-    </section>
+            <button>
+                Explore my work →
+            </button>
 
-    <section class="content-section contact-section" id="contact">
-      <div class="section-heading">
-        <span class="section-number">05 / GET IN TOUCH</span>
-        <h2>Let's connect.</h2>
-      </div>
-      <div class="glass-card contact-card">
-        <p>Interested in Earth observation, geological remote sensing or scientific collaboration?</p>
-        <a class="primary-button" href="mailto:your-email@example.com">Get in touch ↗</a>
-      </div>
-    </section>
+        </section>
 
-    <footer>DESIGNED AROUND CURIOSITY FOR OUR PLANET <span>✳</span> 2026</footer>
-  </main>
+        <!-- ABOUT -->
+        <section class="card glass">
 
-  <script>
-    const earth = document.querySelector('.hero-earth');
-    window.addEventListener('scroll', () => {
-      const scroll = window.scrollY;
-      earth.style.transform =
-        `translateY(${scroll * 0.16}px) rotate(${scroll * 0.008}deg)`;
-    });
+            <div class="card-content">
 
-    const sections = document.querySelectorAll('main section[id]');
-    const links = document.querySelectorAll('.nav-link');
+                <span class="label">
+                    01 — ABOUT
+                </span>
 
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          links.forEach(link => {
-            link.classList.toggle(
-              'active',
-              link.getAttribute('href') === '#' + entry.target.id
-            );
-          });
-        }
-      });
-    }, { threshold: 0.35 });
+                <h2>
+                    A little about me.
+                </h2>
 
-    sections.forEach(section => observer.observe(section));
-  </script>
+                <p>
+                    Passionate about Earth observation,
+                    GIS and remote sensing.
+                </p>
+
+            </div>
+
+            <div class="card-image"></div>
+
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="card glass">
+
+            <div>
+                <span class="label">
+                    02 — EDUCATION
+                </span>
+
+                <h2>
+                    Academic background.
+                </h2>
+
+                <p>
+                    Master's in Earth Observation &
+                    Geodata Science.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="card glass">
+
+            <div>
+                <span class="label">
+                    03 — PROJECTS
+                </span>
+
+                <h2>
+                    Selected research.
+                </h2>
+
+                <p>
+                    Remote sensing and geospatial analysis projects.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
 </body>
 </html>
