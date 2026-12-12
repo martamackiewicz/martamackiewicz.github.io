@@ -7,145 +7,137 @@
 body{
     font-family:'Inter',sans-serif;
     background:#efefef;
-    overflow-x:hidden;
     min-height:100vh;
+    overflow-x:hidden;
 }
 
-/* ===================================
-   EARTH
-=================================== */
+/* EARTH */
 
 .earth{
     position:fixed;
-    right:-120px;
-    top:40px;
 
-    width:1100px;
-    max-width:none;
+    top:40px;
+    left:220px;
+
+    height:92vh;
+    width:auto;
 
     z-index:0;
 
     opacity:0.95;
+
+    pointer-events:none;
 }
 
-/* ===================================
-   SIDEBAR
-=================================== */
+/* SIDEBAR */
 
 .sidebar{
     position:fixed;
 
-    left:40px;
-    top:30px;
+    top:20px;
+    left:20px;
 
-    width:95px;
-    height:90vh;
+    width:90px;
+    height:95vh;
 
     border-radius:40px;
 
     background:
-        linear-gradient(
-            180deg,
-            rgba(15,35,28,.95),
-            rgba(10,20,18,.95)
-        );
-
-    box-shadow:
-        0 0 40px rgba(0,0,0,.25);
+    linear-gradient(
+        180deg,
+        #12362b,
+        #071714
+    );
 
     z-index:100;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.15);
 }
 
 .logo{
     text-align:center;
     font-size:36px;
-    padding:35px 0;
+    padding:28px 0;
 }
 
 .sidebar nav{
     display:flex;
     flex-direction:column;
-    gap:22px;
+    gap:18px;
 
-    padding:30px 10px;
+    padding:20px 8px;
 }
 
 .sidebar a{
     text-decoration:none;
+
     color:white;
 
     text-align:center;
 
-    padding:12px;
-    border-radius:30px;
+    font-size:13px;
 
-    font-size:14px;
+    padding:12px 5px;
+
+    border-radius:25px;
 }
 
 .sidebar .active{
-    background:rgba(150,255,170,.2);
-    border:1px solid rgba(150,255,170,.3);
+    background:
+    rgba(140,255,170,.18);
+
+    border:
+    1px solid rgba(140,255,170,.3);
 }
 
-/* ===================================
-MAIN
-=================================== */
+/* CONTENT */
 
 main{
     position:relative;
-    z-index:2;
 
-    width:900px;
-
-    margin-left:160px;
-    padding:80px 0;
-}
-
-/* ===================================
- GLASS
-=================================== */
-
-.glass{
-
-    background:
-        rgba(10,18,18,.45);
-
-    backdrop-filter:
-        blur(18px);
-
-    -webkit-backdrop-filter:
-        blur(18px);
-
-    border:
-        1px solid
-        rgba(255,255,255,.08);
-
-    box-shadow:
-        0 10px 40px rgba(0,0,0,.2);
-
-}
-
-/* ===================================
- HERO
-=================================== */
-
-.hero{
+    z-index:10;
 
     width:700px;
 
-    border-radius:35px;
+    margin-left:140px;
 
-    padding:
-        60px;
+    padding-top:70px;
+}
 
-    margin-bottom:40px;
+/* GLASS */
+
+.glass{
+    background:
+    rgba(15,20,23,.72);
+
+    backdrop-filter:blur(16px);
+
+    -webkit-backdrop-filter:blur(16px);
+
+    border:
+    1px solid rgba(255,255,255,.06);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+}
+
+/* HERO */
+
+.hero{
+    width:620px;
+
+    padding:45px;
+
+    border-radius:28px;
+
+    margin-bottom:25px;
 }
 
 .hero-top{
-
     color:#89ffb7;
 
-    font-size:14px;
+    font-size:12px;
 
     letter-spacing:4px;
 
@@ -153,113 +145,87 @@ main{
 }
 
 .hero h1{
+    font-size:64px;
 
-    font-size:78px;
-
-    line-height:0.95;
+    line-height:.95;
 
     font-weight:300;
 
     color:white;
 
-    margin-bottom:30px;
+    margin-bottom:25px;
 }
 
 .hero h1 span{
-
-    color:#b1ffba;
+    color:#aefebd;
 
     font-style:italic;
 }
 
 .hero p{
+    color:#d4d4d4;
 
-    color:#d9d9d9;
-
-    font-size:25px;
+    font-size:18px;
 
     line-height:1.6;
 
-    max-width:500px;
+    max-width:400px;
 }
 
 .hero button{
 
-    margin-top:40px;
+    margin-top:30px;
 
     background:transparent;
 
     color:white;
 
     border:
-        1px solid
-        rgba(172,255,189,.7);
+    1px solid rgba(180,255,190,.6);
 
-    padding:
-        18px 30px;
+    border-radius:50px;
 
-    border-radius:100px;
+    padding:14px 28px;
 
     cursor:pointer;
 }
 
-/* ===================================
-CARDS
-=================================== */
+/* CARDS */
 
 .card{
-
-    border-radius:30px;
-
-    margin-bottom:25px;
+    width:760px;
 
     padding:30px;
 
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+    border-radius:26px;
+
+    margin-bottom:22px;
 }
 
 .label{
-
     color:#8effb6;
 
-    letter-spacing:3px;
+    font-size:12px;
 
-    font-size:13px;
+    letter-spacing:3px;
 }
 
 .card h2{
-
     color:white;
 
-    margin-top:10px;
-
-    font-size:42px;
+    font-size:28px;
 
     font-weight:300;
+
+    margin-top:15px;
 }
 
 .card p{
-
-    color:#ddd;
+    color:#d4d4d4;
 
     margin-top:15px;
 
-    max-width:450px;
-
     line-height:1.6;
-}
 
-.card-image{
-
-    width:320px;
-    height:180px;
-
-    border-radius:20px;
-
-    background:
-      url("assets/earth-transparent.png")
-      center center /
-      cover;
+    max-width:450px;
 }
