@@ -136,7 +136,8 @@ main{
 /* HERO */
 
 .hero{
-
+    width:1000px;
+    
     background:
     rgba(0,0,0,.75);
 
@@ -209,7 +210,8 @@ main{
 /* CARDS */
 
 .card{
-
+    width:1000px;
+    
     background:
     rgba(0,0,0,.75);
 
