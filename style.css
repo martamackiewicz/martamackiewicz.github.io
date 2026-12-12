@@ -67,14 +67,6 @@ body{
 
     margin-bottom:30px;
 
-    background:
-    rgba(0,0,0,.55);
-
-    backdrop-filter:blur(20px);
-
-    border-radius:25px;
-
-    padding:20px 40px;
 }
 
 .top-logos img{
