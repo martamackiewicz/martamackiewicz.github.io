@@ -377,3 +377,11 @@ main{
 #contact i:hover {
     color: white;
 }
+
+.photo-credit{
+    text-align: right;
+    font-size: 10px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 20px;
+    padding-bottom: 15px;
+}
