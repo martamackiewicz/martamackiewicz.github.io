@@ -126,9 +126,57 @@
 
             <h2>Projects</h2>
 
-            <p>
-                q
-            </p>
+<details class="project-item">
+    <summary>Characterisation of the detector in the Beacon Observatory</summary>
+
+    <p>
+        Modern astronomy depends greatly on advanced photodetectors, such as Charge-Coupled Devices (CCDs), which are integral components of telescopes worldwide,
+        including the one situated at the Beacon Observatory, University of Kent. <br> <br>
+        Characterising a CCD - determining inherent limitations such as the signal-to-noise ratio, read noise and dynamic range - is important as it allows researchers to gain a deep understanding of the CCD’s performance and therefore optimise the CCD’s operation- maximise its capabilities while mitigating potential sources of noise and uncertainty. This can lead to groundbreaking discoveries and advancements in various fields of research, ranging from astronomy and astrophysics to biomedical imaging and beyond. <br> <br>
+        CCDs are subject to various sources of noise, presenting challenges in acquiring precise and meaningful data. Noise means anything that looks like part of the signal but does not come directly from the source. Background noise might come from the interstellar medium, cosmic background radiation or from the Earth’s atmosphere. Cosmic rays, which are charged particles, produce excess bright dots in CCD images.<br><br>
+        One of the most important sources of noise which needs to be taken into account while acquiring data from a photodetector is read noise. It is timeinvariant - independent of exposure time and operating temperature, however dependent on the read-out speed. This intrinsically limiting uncertainty is generated from sources within the electronics throughout the read process.<br><br>
+        In order to optimize the performance and increase the sensitivity of the CCD detector in the Beacon Observatory, which will enable the detection of fainter objects and capturing more details in astronomical images, these sources of noise must be investigated and the detector must be fully characterised, enabling insight into the past and current quality of data produced by the Beacon Observatory through estimating the read-noise (the uncertainty in the read-out of a pixel value) of the CCD from obtained calibration images, conducting data reduction processes and using image enhancement techniques on obtained data.<br><br>
+        The read noise was estimated with bias frame subtraction, standard deviation, dynamic range, and signal to noise ratio estimation using Python, Photopea, and DS9. A bias frame, dark frame, and a raw frame of Barnard’s Star were appropriately scaled and analysed in the software. The region of Barnard’s Star was selected- the source aperture. The number of pixels and the sum of the image counts in the source aperture were measured through the statistics mode in the software. The same values were recorder for a background aperture- an area several times bigger than the area of the source aperture. Both regions were saved and overlaid on the bias and dark frames and the procedure was repeated.  The read noise was determined for each year from 2016 to 2023. An example difference image used to determine read noise has been included.<br><br>
+        The observed increase in CCD read noise from 4.706 electrons to 5.321 electrons over eight years signifies a decline in optimal performance. This deterioration could stem from various factors, like natural wear and tear or environmental influences. This means the CCD’s sensitivity is no longer as high as it used to be. Modern CCDs exhibit even lower read noise than their predecessors, underscoring ongoing advancements in sensor design.<br><br>
+        As the dynamic range of a CCD depends on its’ read noise, a gradual drop in the detector’s dynamic range has been recorded over the years.
+
+    <p>
+        <strong>Technologies:</strong> Python, Photopea, DS9
+    </p>
+</details>
+
+<details class="project-item">
+    <summary>Modelling protostellar outflows</summary>
+
+    <p>
+        Outputs from an astrophysical model provide valuable insights into the behavior of celestial objects, the formation of structures, and the progression of various astrophysical events. These outputs are then compared to observational data to validate or refine existing theories and models.<br><br>
+        Models of proto stellar outflows which were generated on an HPC cluster called SCIAMA were examined using the VisIt software in order to create visualisations of model data. The model outputs were pre-generated from a Co-orbital setup, with a collimated atomic jet and dense molecular wind being injected into the problem domain from “inlets” on one boundary of the domain.<br><br>
+        The first step of the experiment consisted of producing pseudocolour plot visualisations of the distribution of material density in the model.<br><br>
+        The second step included producing visualisations of the ionised material in the model.<br><br>
+        Next, the atomic material visualization was produced.<br><br>
+        VisIt 3.3.3, used to produce visualisations for this experiment, stands as a versatile data visualization tool crucial for exploring pre-generated astrophysical model outputs.
+    </p>
+
+    <p>
+        <strong>Technologies:</strong> VisIt
+    </p>
+</details>
+
+<details class="project-item">
+    <summary>Data analysis of star clusters</summary>
+
+    <p>
+        The aim of this experiment was to conduct analysis of data from the GaiaDR3 data release in order to identify cluster members of the M41 and M67 star clusters and determine their age and other important properties. Age estimates of said open young and old clusters were derived by using isochrone fitting techniques.<br><br>
+        For this experiment, the isochrone fitting technique was employed. These isochrones, which are theo retical stellar evolution models, generated through numerical simulations representing stars of different masses, were compared to observed distributions of cluster members, specifically to their color-magnitude diagrams (CMD). This approach allowed to deduce essential cluster properties, such as age and distance. The data analysis in this experiment was conducted using a Python program, which was specifically designed to process and analyse the data from the Gaia EDR3 data release.<br><br>
+        As can be seen in Figure 6, the isochrones of 4 and 3 billion years best fit the position of the M67 cluster members. This provides an age estimate of between 3 to 4 billion years for the Messier 67 open cluster. This estimate is close to the actual estimate of 3.2 to 5 billion years.<br><br>
+        Table 3 presents parameters of the M67 cluster gathered through the data analysis process. As these estimates are rather accurate compared to actual values, the number of stars is 375, while the actual number of stars in the cluster is 500. This error might be due to the fact that the cluster selection circle was too small to gather all actual members.<br><br>
+        The assumption of zero or negligible extinction while analysing data for this old cluster can impact age and distance determinations. Extinction primarily affects the color of starlight, causing stars to ap pear redder and fainter. When extinction is ignored or assumed to be negligible, it can lead to errors in determining the intrinsic colors and magnitudes of stars in the cluster. This, in turn, affects the placement of stars on the CMD, potentially leading to incorrect age and distance estimates.<br><br>
+    </p>
+
+    <p>
+        <strong>Technologies:</strong> Python, DS9
+    </p>
+</details>
 
         </section>
 
