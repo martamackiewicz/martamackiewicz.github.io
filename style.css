@@ -111,13 +111,9 @@ body{
 /* BACKGROUNDS */
 
 .background-section{
-
-    min-height:auto;
-
+    min-height:1600px;
     background-size:cover;
-
     background-repeat:no-repeat;
-
     background-position:center;
 }
 
