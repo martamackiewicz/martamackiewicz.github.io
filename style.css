@@ -365,16 +365,13 @@ main{
 .project-gallery {
     display: flex;
     gap: 15px;
-    margin-top: 15px;
     align-items: flex-end;
 }
 
 .project-gallery img {
-    flex: 1;
-    max-width: 48%;
-    height: 250px;
-    object-fit: contain;
-    border-radius: 12px;
+    width: 50%;
+    height: auto;
+    vertical-align: bottom;
 }
 
 .project-image {
