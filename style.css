@@ -278,6 +278,10 @@ main{
     font-size: 18px;
 }
 
+#education span {
+    color: #38e6d4;
+}
+
 /* MOBILE */
 
 @media(max-width:900px){
