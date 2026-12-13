@@ -361,3 +361,16 @@ main{
 .project-item p {
     margin-top: 15px;
 }
+
+.project-gallery {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.project-gallery img {
+    flex: 1;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
