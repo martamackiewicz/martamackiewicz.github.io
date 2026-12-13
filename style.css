@@ -366,13 +366,13 @@ main{
     display: flex;
     gap: 15px;
     align-items: flex-end;
-    border-radius: 12px;
 }
 
 .project-gallery img {
     width: 50%;
     height: auto;
     vertical-align: bottom;
+    border-radius: 12px;
 }
 
 .project-image {
