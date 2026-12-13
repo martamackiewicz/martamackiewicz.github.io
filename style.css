@@ -372,10 +372,21 @@ main{
     color: #38e6d4;
     font-size: 28px;
     transition: 0.3s;
+    vertical-align: middle;
 }
 
 #contact i:hover {
     color: white;
+}
+
+
+#contact a {
+    color: white;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #38e6d4;
 }
 
 .photo-credit{
