@@ -137,9 +137,23 @@
         One of the most important sources of noise which needs to be taken into account while acquiring data from a photodetector is read noise. It is timeinvariant - independent of exposure time and operating temperature, however dependent on the read-out speed. This intrinsically limiting uncertainty is generated from sources within the electronics throughout the read process.<br><br>
         In order to optimize the performance and increase the sensitivity of the CCD detector in the Beacon Observatory, which will enable the detection of fainter objects and capturing more details in astronomical images, these sources of noise must be investigated and the detector must be fully characterised, enabling insight into the past and current quality of data produced by the Beacon Observatory through estimating the read-noise (the uncertainty in the read-out of a pixel value) of the CCD from obtained calibration images, conducting data reduction processes and using image enhancement techniques on obtained data.<br><br>
         The read noise was estimated with bias frame subtraction, standard deviation, dynamic range, and signal to noise ratio estimation using Python, Photopea, and DS9. A bias frame, dark frame, and a raw frame of Barnard’s Star were appropriately scaled and analysed in the software. The region of Barnard’s Star was selected- the source aperture. The number of pixels and the sum of the image counts in the source aperture were measured through the statistics mode in the software. The same values were recorder for a background aperture- an area several times bigger than the area of the source aperture. Both regions were saved and overlaid on the bias and dark frames and the procedure was repeated.  The read noise was determined for each year from 2016 to 2023. An example difference image used to determine read noise has been included.<br><br>
+    </p>
+
+    div class="project-gallery">
+        <img src="assets/beacon1.png" alt="Characterisation of the detector in the Beacon Observatory">
+        <img src="assets/beacon2.png" alt="Characterisation of the detector in the Beacon Observatory">
+    </div>
+    <p>
+        
         The observed increase in CCD read noise from 4.706 electrons to 5.321 electrons over eight years signifies a decline in optimal performance. This deterioration could stem from various factors, like natural wear and tear or environmental influences. This means the CCD’s sensitivity is no longer as high as it used to be. Modern CCDs exhibit even lower read noise than their predecessors, underscoring ongoing advancements in sensor design.<br><br>
         As the dynamic range of a CCD depends on its’ read noise, a gradual drop in the detector’s dynamic range has been recorded over the years.
-
+    </p>
+    
+    div class="project-gallery">
+        <img src="assets/beacon3.png" alt="Characterisation of the detector in the Beacon Observatory">
+        <img src="assets/beacon4.png" alt="Characterisation of the detector in the Beacon Observatory">
+    </div>
+    
     <p>
         <strong>Technologies:</strong> Python, Photopea, DS9
     </p>
