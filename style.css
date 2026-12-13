@@ -188,15 +188,11 @@ main{
     margin-bottom:25px;
 }
 
-.hero h1{
-
-    font-size:78px;
-
-    line-height:.95;
-
-    font-weight:300;
-
-    margin-bottom:25px;
+.hero h1 {
+    font-size: 60px;
+    line-height: .95;
+    font-weight: 300;
+    margin-bottom: 25px;
 }
 
 .hero span{
