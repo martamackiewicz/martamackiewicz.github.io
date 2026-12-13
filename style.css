@@ -366,6 +366,7 @@ main{
     display: flex;
     gap: 15px;
     align-items: flex-end;
+    border-radius: 12px;
 }
 
 .project-gallery img {
@@ -377,5 +378,6 @@ main{
 .project-image {
     width: 70%;
     border-radius: 12px;
-    margin-top: 15px;
+    display: block;
+    margin: 20px auto;
 }
