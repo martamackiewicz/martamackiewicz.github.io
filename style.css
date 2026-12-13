@@ -112,7 +112,7 @@ body{
 
 .background-section{
 
-    min-height:1800px;
+    min-height:auto;
 
     background-size:cover;
 
