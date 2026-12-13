@@ -366,7 +366,7 @@ main{
     display: flex;
     gap: 15px;
     margin-top: 15px;
-    align-items: stretch;
+    align-items: flex-end;
 }
 
 .project-gallery img {
@@ -375,4 +375,10 @@ main{
     height: 250px;
     object-fit: contain;
     border-radius: 12px;
+}
+
+.project-image {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 15px;
 }
