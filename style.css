@@ -367,3 +367,13 @@ main{
     display: block;
     margin: 20px auto;
 }
+
+#contact i {
+    color: #38e6d4;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+#contact i:hover {
+    color: white;
+}
