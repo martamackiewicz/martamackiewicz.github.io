@@ -135,20 +135,10 @@ body{
 
 /* DIVIDER */
 
+
 .divider{
-
-    height:120px;
-
-    background:
-    linear-gradient(
-        to right,
-        #6b0015,
-        #d7002f,
-        #6b0015
-    );
-
-    box-shadow:
-    0 0 50px rgba(215,0,47,.5);
+    height:20px;
+    background:#ff4867;
 }
 
 /* CONTENT */
